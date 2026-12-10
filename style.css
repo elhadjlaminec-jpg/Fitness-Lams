@@ -1,4 +1,4 @@
-/* ===== Couleurs et base ===== */
+/* couleurs et base */
 :root {
   --principal: #ff5a1f;   /* orange */
   --fonce: #1b1b1f;
@@ -20,7 +20,7 @@ h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: center; }
 .fond-gris { background: var(--gris); max-width: none; }
 .fond-gris > * { max-width: 1000px; margin-left: auto; margin-right: auto; }
 
-/* ===== En-tête ===== */
+/* en-tête */
 .header {
   position: sticky; top: 0; z-index: 10;
   display: flex; justify-content: space-between; align-items: center;
@@ -32,7 +32,7 @@ h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: center; }
 .header nav a { color: white; text-decoration: none; margin-left: 1.2rem; }
 .header nav a:hover { color: var(--principal); }
 
-/* ===== Bannière ===== */
+/* bannière */
 .hero {
   text-align: center; color: white;
   padding: 7rem 1.5rem;
@@ -47,7 +47,7 @@ h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: center; }
 }
 .btn:hover { opacity: .85; }
 
-/* ===== Cartes d'offres ===== */
+/* cartes d'offres */
 .cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
 .carte {
   position: relative; padding: 2rem; border-radius: 12px;
@@ -62,12 +62,12 @@ h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: center; }
 .prix span { font-size: 1rem; color: var(--texte); font-weight: normal; }
 .carte ul { list-style: none; }
 
-/* ===== Planning ===== */
+/* planning */
 table { width: 100%; border-collapse: collapse; background: white; }
 th, td { padding: .8rem; text-align: center; border-bottom: 1px solid #e3e3e8; }
 th { background: var(--fonce); color: white; }
 
-/* ===== Simulateur ===== */
+/* simulateur */
 .simulateur { display: flex; flex-direction: column; gap: .6rem; max-width: 450px; margin: 0 auto; }
 .simulateur select { padding: .6rem; border-radius: 8px; border: 1px solid #ccc; font-size: 1rem; }
 .case { display: flex; gap: .5rem; align-items: center; margin-top: .5rem; }
@@ -79,10 +79,10 @@ th { background: var(--fonce); color: white; }
 .resultat strong { color: var(--principal); font-size: 1.3rem; }
 .economie { color: #7ee787; margin-top: .5rem; }
 
-/* ===== Pied de page ===== */
+/* pied de page */
 .footer { text-align: center; padding: 1.5rem; background: var(--fonce); color: #aaa; font-size: .9rem; }
 
-/* ===== Téléphone ===== */
+/* téléphone */
 @media (max-width: 600px) {
   .header { flex-direction: column; gap: .5rem; }
   .header nav a { margin: 0 .5rem; }
