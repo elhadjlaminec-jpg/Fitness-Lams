@@ -131,3 +131,4 @@ th { background: var(--fonce); color: white; }
   .avantages::before { display: none; }
 }
 #contact { text-align: center; }
+#contact a { color: var(--principal); font-weight: bold; text-decoration: none; }
