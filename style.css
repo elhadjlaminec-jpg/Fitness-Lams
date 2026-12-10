@@ -41,7 +41,7 @@ h2 { font-size: 2.4rem; margin-bottom: 1.5rem; text-align: center; }
 .hero {
   text-align: center; color: white;
   padding: 7rem 1.5rem;
-  background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.85)),
+  background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.6)),
     url("https://images.unsplash.com/photo-1672344048213-76b6e77304bd?w=1600&q=70&auto=format") center / cover;
   border-bottom: 4px solid var(--principal);
 }
@@ -76,14 +76,14 @@ h2 { font-size: 2.4rem; margin-bottom: 1.5rem; text-align: center; }
 /* section sombre */
 .sombre { background: var(--fonce); color: white; max-width: none; }
 #espaces {
-  background: linear-gradient(rgba(10,10,10,.88), rgba(10,10,10,.93)),
+  background: linear-gradient(rgba(10,10,10,.55), rgba(10,10,10,.7)),
     url("https://images.unsplash.com/photo-1775993699105-4d18bcac7e54?w=1600&q=60&auto=format") center / cover;
 }
 .sombre > * { max-width: 1000px; margin-left: auto; margin-right: auto; }
 
 /* espaces */
 .espaces { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
-.espace { border-radius: 12px; overflow: hidden; background: #161616; border: 1px solid #2a2a2a; transition: box-shadow .3s, transform .3s; }
+.espace { border-radius: 12px; overflow: hidden; background: rgba(15,15,15,.8); border: 1px solid #333; transition: box-shadow .3s, transform .3s; }
 .espace:hover { transform: translateY(-4px); box-shadow: 0 0 25px rgba(225, 6, 0, .45); }
 .espace-haut { height: 110px; display: flex; align-items: flex-end; padding: .8rem 1.2rem; background: linear-gradient(160deg, #1a1a1a, #000); color: var(--principal); font: italic 700 2.6rem 'Oswald', Arial, sans-serif; }
 .espace h3 { padding: 1rem 1.2rem .3rem; font-size: 1.4rem; }
