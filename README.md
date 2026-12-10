@@ -1,4 +1,4 @@
-# PulseFit
+# Fitness Lams
 
 Site d'une salle de sport (inventée) que j'ai fait pour m'entraîner en HTML, CSS et JavaScript.
 
