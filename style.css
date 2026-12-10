@@ -63,13 +63,32 @@ h2::after { content: ""; display: block; width: 60px; height: 4px; background: v
 .btn-blanc { background: white; color: var(--fonce); }
 .btn-petit { padding: .5rem 1.1rem; font-size: .9rem; }
 
+/* avantages */
+.avantages {
+  position: relative; display: flex; justify-content: center; flex-wrap: wrap; gap: 2rem;
+  padding: 3rem 1.5rem; max-width: 1000px; margin: 0 auto;
+}
+.avantages::before { content: ""; position: absolute; left: 10%; right: 10%; top: 5.2rem; height: 2px; background: #ddd; z-index: -1; }
+.avantage { width: 140px; text-align: center; font-size: .9rem; color: #555; }
+.avantage span {
+  display: flex; align-items: center; justify-content: center;
+  width: 90px; height: 90px; margin: 0 auto .7rem;
+  border: 2px solid var(--fonce); border-radius: 8px; background: white;
+  font: italic 700 1.5rem 'Oswald', Arial, sans-serif; color: var(--principal);
+}
+
+/* section sombre */
+.sombre { background: var(--fonce); color: white; max-width: none; }
+.sombre > * { max-width: 1000px; margin-left: auto; margin-right: auto; }
+
 /* espaces */
 .espaces { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
-.espace { border-radius: 12px; overflow: hidden; background: white; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
-.espace-haut { height: 110px; display: flex; align-items: flex-end; padding: .8rem 1.2rem; background: var(--fonce); color: var(--principal); font: italic 700 2.6rem 'Oswald', Arial, sans-serif; }
+.espace { border-radius: 12px; overflow: hidden; background: #161616; border: 1px solid #2a2a2a; transition: box-shadow .3s, transform .3s; }
+.espace:hover { transform: translateY(-4px); box-shadow: 0 0 25px rgba(225, 6, 0, .45); }
+.espace-haut { height: 110px; display: flex; align-items: flex-end; padding: .8rem 1.2rem; background: linear-gradient(160deg, #1a1a1a, #000); color: var(--principal); font: italic 700 2.6rem 'Oswald', Arial, sans-serif; }
 .espace-haut.bleu { color: var(--bleu-clair); }
 .espace h3 { padding: 1rem 1.2rem .3rem; font-size: 1.4rem; }
-.espace p { padding: 0 1.2rem 1.3rem; color: #555; }
+.espace p { padding: 0 1.2rem 1.3rem; color: #bbb; }
 
 /* cartes d'offres */
 .cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
@@ -113,5 +132,6 @@ th { background: var(--bleu); color: white; }
   .header nav a { margin: 0 .5rem; }
   .hero h1 { font-size: 2.4rem; }
   table { font-size: .8rem; }
+  .avantages::before { display: none; }
 }
 #contact { text-align: center; }
