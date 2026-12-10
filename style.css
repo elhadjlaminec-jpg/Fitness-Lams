@@ -134,3 +134,15 @@ th { background: var(--fonce); color: white; }
 }
 #contact { text-align: center; }
 #contact a { color: var(--principal); font-weight: bold; text-decoration: none; }
+
+/* photos des espaces */
+.espace-haut { height: 150px; background-size: cover; background-position: center; }
+.espace-haut.muscu { background-image: linear-gradient(transparent 30%, rgba(0,0,0,.85)), url("https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?w=800&q=70&auto=format"); }
+.espace-haut.cardio { background-image: linear-gradient(transparent 30%, rgba(0,0,0,.85)), url("https://images.unsplash.com/photo-1578763363228-6e8428de69b2?w=800&q=70&auto=format"); }
+.espace-haut.cours { background-image: linear-gradient(transparent 30%, rgba(0,0,0,.85)), url("https://images.unsplash.com/photo-1518310383802-640c2de311b2?w=800&q=70&auto=format"); }
+
+/* fond du simulateur */
+#simulateur {
+  background: linear-gradient(rgba(244,244,246,.82), rgba(244,244,246,.9)),
+    url("https://images.unsplash.com/photo-1562771242-a02d9090c90c?w=1600&q=60&auto=format") center / cover;
+}
