@@ -41,7 +41,8 @@ h2 { font-size: 2.4rem; margin-bottom: 1.5rem; text-align: center; }
 .hero {
   text-align: center; color: white;
   padding: 7rem 1.5rem;
-  background: linear-gradient(135deg, #0a0a0a 40%, #222);
+  background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.85)),
+    url("https://images.unsplash.com/photo-1672344048213-76b6e77304bd?w=1600&q=70&auto=format") center / cover;
   border-bottom: 4px solid var(--principal);
 }
 .hero h1 { font-size: 3.6rem; line-height: 1.1; margin-bottom: 1rem; }
@@ -74,6 +75,10 @@ h2 { font-size: 2.4rem; margin-bottom: 1.5rem; text-align: center; }
 
 /* section sombre */
 .sombre { background: var(--fonce); color: white; max-width: none; }
+#espaces {
+  background: linear-gradient(rgba(10,10,10,.88), rgba(10,10,10,.93)),
+    url("https://images.unsplash.com/photo-1775993699105-4d18bcac7e54?w=1600&q=60&auto=format") center / cover;
+}
 .sombre > * { max-width: 1000px; margin-left: auto; margin-right: auto; }
 
 /* espaces */
