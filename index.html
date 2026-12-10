@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseFit – Salle de sport à Vanves</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. En-tête avec le menu -->
+  <header class="header">
+    <a href="#" class="logo">Pulse<span>Fit</span></a>
+    <nav>
+      <a href="#offres">Offres</a>
+      <a href="#planning">Planning</a>
+      <a href="#simulateur">Simulateur</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- 2. Bannière d'accueil -->
+  <section class="hero">
+    <h1>Dépasse tes limites</h1>
+    <p>Salle ouverte 7j/7 de 6h à 23h, coachs diplômés, plus de 30 cours par semaine.</p>
+    <a href="#simulateur" class="btn">Calculer mon abonnement</a>
+  </section>
+
+  <!-- 3. Les offres d'abonnement -->
+  <section id="offres" class="section">
+    <h2>Nos offres</h2>
+    <div class="cartes">
+      <article class="carte">
+        <h3>Basic</h3>
+        <p class="prix">24,99 € <span>/ mois</span></p>
+        <ul>
+          <li>Accès musculation et cardio</li>
+          <li>Vestiaires et casiers</li>
+        </ul>
+      </article>
+      <article class="carte populaire">
+        <p class="badge">Le plus choisi</p>
+        <h3>Premium</h3>
+        <p class="prix">34,99 € <span>/ mois</span></p>
+        <ul>
+          <li>Tout Basic</li>
+          <li>Cours collectifs illimités</li>
+          <li>1 séance coaching offerte</li>
+        </ul>
+      </article>
+      <article class="carte">
+        <h3>Ultimate</h3>
+        <p class="prix">49,99 € <span>/ mois</span></p>
+        <ul>
+          <li>Tout Premium</li>
+          <li>Accès à toutes les salles</li>
+          <li>Venir avec un ami</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4. Le planning des cours -->
+  <section id="planning" class="section fond-gris">
+    <h2>Planning des cours</h2>
+    <table>
+      <thead>
+        <tr><th>Horaire</th><th>Lundi</th><th>Mercredi</th><th>Vendredi</th><th>Samedi</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>9h</td><td>Yoga</td><td>Pilates</td><td>Yoga</td><td>Cross-training</td></tr>
+        <tr><td>12h30</td><td>Abdos express</td><td>Cardio boxe</td><td>Abdos express</td><td>—</td></tr>
+        <tr><td>18h30</td><td>Cross-training</td><td>RPM vélo</td><td>Body pump</td><td>Zumba</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 5. Le simulateur de prix (géré par script.js) -->
+  <section id="simulateur" class="section">
+    <h2>Simule ton abonnement</h2>
+    <form id="form-simulateur" class="simulateur">
+      <label for="formule">Formule</label>
+      <select id="formule">
+        <option value="24.99">Basic – 24,99 €/mois</option>
+        <option value="34.99" selected>Premium – 34,99 €/mois</option>
+        <option value="49.99">Ultimate – 49,99 €/mois</option>
+      </select>
+
+      <label for="duree">Durée d'engagement</label>
+      <select id="duree">
+        <option value="1">Sans engagement (1 mois)</option>
+        <option value="6">6 mois (-5 %)</option>
+        <option value="12" selected>12 mois (-10 %)</option>
+      </select>
+
+      <label class="case">
+        <input type="checkbox" id="etudiant"> Je suis étudiant (-15 %)
+      </label>
+
+      <p class="info">Frais d'inscription : 30 €, offerts pour un engagement de 12 mois.</p>
+    </form>
+
+    <div class="resultat">
+      <p>Prix par mois : <strong id="prix-mois">—</strong></p>
+      <p>Total sur la durée : <strong id="prix-total">—</strong></p>
+      <p class="economie" id="economie"></p>
+    </div>
+  </section>
+
+  <!-- 6. Contact -->
+  <section id="contact" class="section fond-gris">
+    <h2>Nous trouver</h2>
+    <p>12 rue de l'Exemple, 92170 Vanves · 01 23 45 67 89</p>
+    <p><em>Site fictif réalisé dans le cadre d'un projet personnel.</em></p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 PulseFit – Projet réalisé par El Hadji Lamine Camara</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
