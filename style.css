@@ -1,8 +1,6 @@
 /* couleurs et base */
 :root {
   --principal: #e10600; /* rouge */
-  --bleu: #1d4ed8;
-  --bleu-clair: #60a5fa;
   --fonce: #0a0a0a;   /* noir */
   --gris: #f4f4f6;
   --texte: #2b2b2b;
@@ -21,7 +19,6 @@ h1, h2, h3, .logo, .header nav a, .btn, .bandeau {
   text-transform: uppercase; font-style: italic;
 }
 h2 { font-size: 2.4rem; margin-bottom: 1.5rem; text-align: center; }
-h2::after { content: ""; display: block; width: 60px; height: 4px; background: var(--principal); margin: .4rem auto 0; }
 
 .section { padding: 4rem 1.5rem; max-width: 1000px; margin: 0 auto; }
 .fond-gris { background: var(--gris); max-width: none; }
@@ -38,13 +35,13 @@ h2::after { content: ""; display: block; width: 60px; height: 4px; background: v
 .logo span { color: var(--principal); }
 .header nav a { color: white; text-decoration: none; margin-left: 1.2rem; letter-spacing: .5px; }
 .header nav { margin-left: auto; margin-right: 1.5rem; }
-.header nav a:hover { color: var(--bleu-clair); }
+.header nav a:hover { color: var(--principal); }
 
 /* bannière */
 .hero {
   text-align: center; color: white;
   padding: 7rem 1.5rem;
-  background: linear-gradient(135deg, #0a0a0a 40%, var(--bleu));
+  background: linear-gradient(135deg, #0a0a0a 40%, #222);
   border-bottom: 4px solid var(--principal);
 }
 .hero h1 { font-size: 3.6rem; line-height: 1.1; margin-bottom: 1rem; }
@@ -86,7 +83,6 @@ h2::after { content: ""; display: block; width: 60px; height: 4px; background: v
 .espace { border-radius: 12px; overflow: hidden; background: #161616; border: 1px solid #2a2a2a; transition: box-shadow .3s, transform .3s; }
 .espace:hover { transform: translateY(-4px); box-shadow: 0 0 25px rgba(225, 6, 0, .45); }
 .espace-haut { height: 110px; display: flex; align-items: flex-end; padding: .8rem 1.2rem; background: linear-gradient(160deg, #1a1a1a, #000); color: var(--principal); font: italic 700 2.6rem 'Oswald', Arial, sans-serif; }
-.espace-haut.bleu { color: var(--bleu-clair); }
 .espace h3 { padding: 1rem 1.2rem .3rem; font-size: 1.4rem; }
 .espace p { padding: 0 1.2rem 1.3rem; color: #bbb; }
 
@@ -101,14 +97,14 @@ h2::after { content: ""; display: block; width: 60px; height: 4px; background: v
   position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
   background: var(--principal); color: white; padding: .1rem .8rem; border-radius: 20px; font-size: .8rem;
 }
-.prix { font-size: 2rem; font-weight: bold; color: var(--bleu); margin: .8rem 0; }
+.prix { font-size: 2rem; font-weight: bold; color: var(--principal); margin: .8rem 0; }
 .prix span { font-size: 1rem; color: var(--texte); font-weight: normal; }
 .carte ul { list-style: none; }
 
 /* planning */
 table { width: 100%; border-collapse: collapse; background: white; }
 th, td { padding: .8rem; text-align: center; border-bottom: 1px solid #e3e3e8; }
-th { background: var(--bleu); color: white; }
+th { background: var(--fonce); color: white; }
 
 /* simulateur */
 .simulateur { display: flex; flex-direction: column; gap: .6rem; max-width: 450px; margin: 0 auto; }
@@ -119,11 +115,11 @@ th { background: var(--bleu); color: white; }
   max-width: 450px; margin: 1.5rem auto 0; padding: 1.5rem;
   border-radius: 12px; background: var(--fonce); color: white; text-align: center;
 }
-.resultat strong { color: var(--bleu-clair); font-size: 1.3rem; }
+.resultat strong { color: #ff3b30; font-size: 1.3rem; }
 .economie { color: #7ee787; margin-top: .5rem; }
 
 /* pied de page */
-.footer { text-align: center; padding: 1.5rem; background: var(--fonce); color: #aaa; border-top: 4px solid var(--bleu); font-size: .9rem; }
+.footer { text-align: center; padding: 1.5rem; background: var(--fonce); color: #aaa; border-top: 4px solid var(--principal); font-size: .9rem; }
 
 /* téléphone */
 @media (max-width: 600px) {
