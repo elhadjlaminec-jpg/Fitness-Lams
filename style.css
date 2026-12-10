@@ -65,13 +65,11 @@ h2 { font-size: 2.4rem; margin-bottom: 1.5rem; text-align: center; }
   position: relative; display: flex; justify-content: center; flex-wrap: wrap; gap: 2rem;
   padding: 3rem 1.5rem; max-width: 1000px; margin: 0 auto;
 }
-.avantages::before { content: ""; position: absolute; left: 10%; right: 10%; top: 5.2rem; height: 2px; background: #ddd; z-index: -1; }
 .avantage { width: 140px; text-align: center; font-size: .9rem; color: #555; }
 .avantage span {
   display: flex; align-items: center; justify-content: center;
-  width: 90px; height: 90px; margin: 0 auto .7rem;
-  border: 2px solid var(--fonce); border-radius: 8px; background: white;
-  font: italic 700 1.5rem 'Oswald', Arial, sans-serif; color: var(--principal);
+  height: 50px; margin: 0 auto .3rem;
+  font: italic 700 2rem 'Oswald', Arial, sans-serif; color: var(--principal);
 }
 
 /* section sombre */
@@ -128,7 +126,6 @@ th { background: var(--fonce); color: white; }
   .header nav a { margin: 0 .5rem; }
   .hero h1 { font-size: 2.4rem; }
   table { font-size: .8rem; }
-  .avantages::before { display: none; }
 }
 #contact { text-align: center; }
 #contact a { color: var(--principal); font-weight: bold; text-decoration: none; }
