@@ -1,0 +1,91 @@
+/* ===== Couleurs et base ===== */
+:root {
+  --principal: #ff5a1f;   /* orange */
+  --fonce: #1b1b1f;
+  --gris: #f4f4f6;
+  --texte: #2b2b2b;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--texte);
+  line-height: 1.6;
+}
+
+h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: center; }
+
+.section { padding: 4rem 1.5rem; max-width: 1000px; margin: 0 auto; }
+.fond-gris { background: var(--gris); max-width: none; }
+.fond-gris > * { max-width: 1000px; margin-left: auto; margin-right: auto; }
+
+/* ===== En-tête ===== */
+.header {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem 1.5rem;
+  background: var(--fonce);
+}
+.logo { color: white; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
+.logo span { color: var(--principal); }
+.header nav a { color: white; text-decoration: none; margin-left: 1.2rem; }
+.header nav a:hover { color: var(--principal); }
+
+/* ===== Bannière ===== */
+.hero {
+  text-align: center; color: white;
+  padding: 7rem 1.5rem;
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), var(--fonce);
+}
+.hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+.hero p { margin-bottom: 2rem; }
+
+.btn {
+  display: inline-block; padding: .8rem 1.6rem; border-radius: 30px;
+  background: var(--principal); color: white; text-decoration: none; font-weight: bold;
+}
+.btn:hover { opacity: .85; }
+
+/* ===== Cartes d'offres ===== */
+.cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+.carte {
+  position: relative; padding: 2rem; border-radius: 12px;
+  border: 2px solid #e3e3e8; text-align: center;
+}
+.carte.populaire { border-color: var(--principal); }
+.badge {
+  position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+  background: var(--principal); color: white; padding: .1rem .8rem; border-radius: 20px; font-size: .8rem;
+}
+.prix { font-size: 2rem; font-weight: bold; color: var(--principal); margin: .8rem 0; }
+.prix span { font-size: 1rem; color: var(--texte); font-weight: normal; }
+.carte ul { list-style: none; }
+
+/* ===== Planning ===== */
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: .8rem; text-align: center; border-bottom: 1px solid #e3e3e8; }
+th { background: var(--fonce); color: white; }
+
+/* ===== Simulateur ===== */
+.simulateur { display: flex; flex-direction: column; gap: .6rem; max-width: 450px; margin: 0 auto; }
+.simulateur select { padding: .6rem; border-radius: 8px; border: 1px solid #ccc; font-size: 1rem; }
+.case { display: flex; gap: .5rem; align-items: center; margin-top: .5rem; }
+.info { font-size: .9rem; color: #777; }
+.resultat {
+  max-width: 450px; margin: 1.5rem auto 0; padding: 1.5rem;
+  border-radius: 12px; background: var(--fonce); color: white; text-align: center;
+}
+.resultat strong { color: var(--principal); font-size: 1.3rem; }
+.economie { color: #7ee787; margin-top: .5rem; }
+
+/* ===== Pied de page ===== */
+.footer { text-align: center; padding: 1.5rem; background: var(--fonce); color: #aaa; font-size: .9rem; }
+
+/* ===== Téléphone ===== */
+@media (max-width: 600px) {
+  .header { flex-direction: column; gap: .5rem; }
+  .header nav a { margin: 0 .5rem; }
+  .hero h1 { font-size: 2.2rem; }
+  table { font-size: .8rem; }
+}
