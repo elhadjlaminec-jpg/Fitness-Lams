@@ -72,35 +72,32 @@
     <div class="cartes">
       <article class="carte">
         <h3>Classic</h3>
-        <p class="prix">30 € <span>/ mois</span></p>
-        <p class="promo">19 € le premier mois</p>
+        <p class="prix">7,99 € <span>/ semaine</span></p>
+        <p class="promo">soit 31,96 € toutes les 4 semaines</p>
         <ul>
+          <li>Sans engagement annuel</li>
           <li>Accès illimité à tous les clubs</li>
-          <li>Cours vidéo en libre accès</li>
-          <li>Appli pour suivre ta progression</li>
         </ul>
       </article>
       <article class="carte populaire">
-        <p class="badge">Le plus choisi</p>
+        <p class="badge">Meilleure offre</p>
         <h3>Premium</h3>
-        <p class="prix">45 € <span>/ mois</span></p>
-        <p class="promo">19 € le premier mois</p>
+        <p class="prix">9,99 € <span>/ semaine</span></p>
+        <p class="promo">soit 39,96 € toutes les 4 semaines</p>
         <ul>
           <li>Tout Classic</li>
-          <li>Cours collectifs avec coach</li>
-          <li>Hydromassage et plateforme vibrante</li>
-          <li>Balance d'analyse corporelle</li>
+          <li>Fontaine à boissons fruitées</li>
+          <li>Plateforme oscillante</li>
+          <li>Scanner 3D et analyse corporelle</li>
         </ul>
       </article>
       <article class="carte">
         <h3>Lams+</h3>
-        <p class="prix">50 € <span>/ mois</span></p>
-        <p class="promo">19 € le premier mois</p>
+        <p class="prix">10,99 € <span>/ semaine</span></p>
+        <p class="promo">soit 43,96 € toutes les 4 semaines</p>
         <ul>
           <li>Tout Premium</li>
-          <li>Viens avec un ami à chaque séance</li>
-          <li>Cours HIIT, boxe et biking</li>
-          <li>-10 % à la boutique du club</li>
+          <li>Carte partageable avec une personne de ton foyer</li>
         </ul>
       </article>
     </div>
@@ -127,9 +124,9 @@
     <form id="form-simulateur" class="simulateur">
       <label for="formule">Formule</label>
       <select id="formule">
-        <option value="30">Classic – 30 €/mois</option>
-        <option value="45" selected>Premium – 45 €/mois</option>
-        <option value="50">Lams+ – 50 €/mois</option>
+        <option value="31.96">Classic – 7,99 €/semaine</option>
+        <option value="39.96" selected>Premium – 9,99 €/semaine</option>
+        <option value="43.96">Lams+ – 10,99 €/semaine</option>
       </select>
 
       <label for="duree">Durée d'engagement</label>
@@ -147,7 +144,7 @@
     </form>
 
     <div class="resultat">
-      <p>Prix par mois : <strong id="prix-mois">—</strong></p>
+      <p>Prix toutes les 4 semaines : <strong id="prix-mois">—</strong></p>
       <p>Total sur la durée : <strong id="prix-total">—</strong></p>
       <p class="economie" id="economie"></p>
     </div>
