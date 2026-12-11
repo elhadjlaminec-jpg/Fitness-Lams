@@ -140,11 +140,29 @@ th { background: var(--fonce); color: white; }
 /* photos des espaces */
 .espace-haut { height: 150px; background-size: cover; background-position: center; }
 .espace-haut.muscu { background-image: linear-gradient(transparent 30%, rgba(0,0,0,.85)), url("https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=70&auto=format"); }
-.espace-haut.cardio { background-image: linear-gradient(transparent 30%, rgba(0,0,0,.85)), url("https://images.unsplash.com/photo-1578763363228-6e8428de69b2?w=800&q=70&auto=format"); }
-.espace-haut.cours { background-image: linear-gradient(transparent 30%, rgba(0,0,0,.85)), url("https://images.unsplash.com/photo-1518310383802-640c2de311b2?w=800&q=70&auto=format"); }
+.espace-haut.cardio { background-image: linear-gradient(transparent 30%, rgba(0,0,0,.85)), url("https://images.unsplash.com/photo-1591940765155-0604537032a5?w=800&q=70&auto=format"); }
+.espace-haut.cours { background-image: linear-gradient(transparent 30%, rgba(0,0,0,.85)), url("https://images.unsplash.com/photo-1597076545399-91a3ff0e71b3?w=800&q=70&auto=format"); }
 
 /* fond du simulateur */
 #simulateur {
   background: linear-gradient(rgba(244,244,246,.82), rgba(244,244,246,.9)),
-    url("https://images.unsplash.com/photo-1562771242-a02d9090c90c?w=1600&q=60&auto=format") center / cover;
+    url("https://images.unsplash.com/photo-1517931524326-bdd55a541177?w=1600&q=60&auto=format") center / cover;
 }
+
+/* fleche pour monter / descendre */
+.fleche {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: #e10600;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 50;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .4);
+}
+.fleche:hover { background: #b00500; }
