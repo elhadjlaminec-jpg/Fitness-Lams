@@ -38,3 +38,17 @@ formule.addEventListener("change", calculer);
 duree.addEventListener("change", calculer);
 etudiant.addEventListener("change", calculer);
 calculer();
+
+// fleche : descend tant qu'on est en haut, remonte sinon
+const fleche = document.getElementById("fleche");
+function majFleche() {
+  const enHaut = window.scrollY < (document.body.scrollHeight - window.innerHeight) / 2;
+  fleche.textContent = enHaut ? "↓" : "↑";
+  fleche.setAttribute("aria-label", enHaut ? "Descendre" : "Remonter");
+}
+fleche.addEventListener("click", () => {
+  const enHaut = fleche.textContent === "↓";
+  window.scrollTo({ top: enHaut ? document.body.scrollHeight : 0, behavior: "smooth" });
+});
+window.addEventListener("scroll", majFleche);
+majFleche();
